@@ -1,0 +1,7 @@
+cat << 'EOF' > .gitignore
+bin/
+vendor/
+.env
+*.log
+pgdata/
+EOF
